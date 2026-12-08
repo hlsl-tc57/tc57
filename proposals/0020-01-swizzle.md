@@ -1,6 +1,6 @@
 ---
-title: "0020 - 0/1 Swizzles"
-slug: "0020"
+title: "0021 - 0/1 Swizzles"
+slug: "0021"
 params:
   authors:
     - pow2clk: Gregory Roth
