@@ -20,13 +20,13 @@ A fragment shader may also be called a \textit{pixel} shader.
 \textit{intersection}, \textit{any hit}, \textit{closest hit}, \textit{miss},
 and \textit{callable}.
 
-\p During shader compilation the target shader stage must be know to the
+\p During shader compilation the target shader stage must be known to the
 compiler. This may be provided by the compiler from the user, or with a source
 attribute (\ref{Decl.Attribute.Shader}). Declarations defined in the standard
 library clauses (\ref{Library}) may restrict availability based on target shader
 stage. A program is ill-formed if it relies on a declaration that is not
 available in the target shader stage. An implementation may omit diagnostics for
-provably unreachable.
+provably unreachable statements.
 
 \p All conforming implementations must support the basic compute stage; all
 other stages are optional except that any conforming implementation that
