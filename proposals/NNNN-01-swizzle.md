@@ -1,7 +1,6 @@
 ---
-title: "NNNN - 0/1 Swizzles"
-slug: "NNNN"
-draft: true
+title: "0020 - 0/1 Swizzles"
+slug: "0020"
 params:
   authors:
     - pow2clk: Gregory Roth
